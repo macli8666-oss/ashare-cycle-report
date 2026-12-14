@@ -1,40 +1,40 @@
 {
  "cu": {
-  "last_close": 12096.5,
-  "last_date": "2026-12-10",
+  "last_close": 11978.5,
+  "last_date": "2026-12-11",
   "above": false,
   "last_cross_eval": [
    "above",
-   "2026-12-04"
+   "2026-12-11"
   ],
   "near_alerted": "2026-W08"
  },
  "gold": {
-  "last_close": 3705.0,
-  "last_date": "2026-12-10",
+  "last_close": 3753.1,
+  "last_date": "2026-12-11",
   "above4500": false,
-  "below3800": false,
+  "below3800": true,
   "last_cross_eval": [
    "below3800",
-   "2026-12-04"
+   "2026-12-11"
   ],
   "near_alerted": "2026-W12"
  },
  "brent": {
-  "last_close": 89.56,
-  "last_date": "2026-12-10",
+  "last_close": 84.46,
+  "last_date": "2026-12-11",
   "streak80": true,
   "below65": false,
-  "last_streak_eval": "2026-12-04",
+  "last_streak_eval": "2026-12-11",
   "last_cross_eval": [
    "below65",
-   "2026-12-04"
+   "2026-12-11"
   ]
  },
  "rzrq": {
   "below": true,
-  "last_date": "2026-12-10",
-  "last_val": 22361.80349574,
+  "last_date": "2026-12-11",
+  "last_val": 22267.63843734,
   "near_alerted": "2026-W09"
  },
  "cn10y": {
