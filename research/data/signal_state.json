@@ -10,8 +10,8 @@
   "near_alerted": "2026-W08"
  },
  "gold": {
-  "last_close": 3651.0,
-  "last_date": "2026-12-24",
+  "last_close": 3607.0,
+  "last_date": "2026-12-28",
   "above4500": false,
   "below3800": true,
   "last_cross_eval": [
@@ -21,8 +21,8 @@
   "near_alerted": "2026-W12"
  },
  "brent": {
-  "last_close": 87.97,
-  "last_date": "2026-12-24",
+  "last_close": 88.02,
+  "last_date": "2026-12-28",
   "streak80": true,
   "below65": false,
   "last_streak_eval": "2026-12-18",
@@ -33,8 +33,8 @@
  },
  "rzrq": {
   "below": true,
-  "last_date": "2026-12-25",
-  "last_val": 21938.37709154,
+  "last_date": "2026-12-28",
+  "last_val": 21894.05784483,
   "near_alerted": "2026-W09"
  },
  "cn10y": {
